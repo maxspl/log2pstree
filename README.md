@@ -18,8 +18,8 @@
 ## Installation
 
 ```bash
-git clone <this-repo>
-cd <repo>
+git clone https://github.com/maxspl/log2pstree.git
+cd log2pstree
 ```
 ---
 
